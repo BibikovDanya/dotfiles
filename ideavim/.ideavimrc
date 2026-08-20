@@ -67,6 +67,7 @@ map <leader>pr <Action>(ExternalSystem.RefreshAllProjects)
 map <leader>ps <Action>(SelectInProjectView)
 map <leader>pv <Action>(IdeaVim.ReloadVimRc.reload)
 map <leader>pw <Action>(ActivateProjectToolWindow)
+map <leader>pw <Action>(SelectInProjectView)
 
 " r - rename
 map <leader>r <Action>(RenameElement)
@@ -82,6 +83,9 @@ map <leader>cr <Action>(RunClass)
 map <leader>rr <Action>(Run)
 map <leader>dr <Action>(Debug)
 map <leader>dc <Action>(Console.Jdbc.Execute)
+
+map <leader>n <Action>(NextDiff)
+map <leader>v <Action>(PreviousDiff)
 
 " Test
 

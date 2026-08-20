@@ -51,7 +51,7 @@ vim.keymap.set("n", "<leader>bf", ":Neotree buffers reveal toggle float<CR>", {}
 
 -- vim-lspconfig
 vim.keymap.set("n", "K", vim.lsp.buf.hover, {})
-vim.keymap.set("n", "<leader>gd", vim.lsp.buf.definition, {})
+--vim.keymap.set("n", "<leader>gd", vim.lsp.buf.definition, {})
 vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, {})
 vim.keymap.set("n", "<leader>gf", vim.lsp.buf.format, {})
 vim.keymap.set("n", "<leader>ll", vim.lsp.buf.format, {})
@@ -63,6 +63,12 @@ vim.keymap.set("n", "<leader>gs", vim.cmd.Git)
 -- gitsigns
 vim.keymap.set("n", "<leader>gp", ":Gitsigns preview_hunk<CR>", {})
 vim.keymap.set("n", "<leader>ga", ":Gitsigns toggle_current_line_blame<CR>", {})
+
+-- diffview
+vim.keymap.set("n", "<leader>gd", ":DiffviewOpen<CR>")
+vim.keymap.set("n", "<leader>gD", ":DiffviewClose<CR>")
+vim.keymap.set("n", "<leader>gc", ":DiffviewOpen HEAD~3<CR>")  -- diff с коммитом
+-- :DiffviewOpen branch1..master
 
 -- vim-test
 vim.keymap.set("n", "<leader>t", ":TestNearest<CR>", {})

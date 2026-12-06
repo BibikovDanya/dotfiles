@@ -7,11 +7,11 @@ return {
 
     config = function()
       require("catppuccin").setup({
-        transparent_background = true,
+        transparent_background = false,
         term_colors = true,
         show_end_of_buffer = true,
       })
-      vim.cmd.colorscheme "catppuccin-mocha"
+      vim.cmd.colorscheme "catppuccin"
     end
   }
 }

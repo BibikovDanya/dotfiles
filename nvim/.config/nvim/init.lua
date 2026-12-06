@@ -4,6 +4,8 @@ vim.g.maplocalleader = ' '
 vim.o.termguicolors = true
 vim.opt.showmode = false -- Duplicated lualine
 vim.opt.cursorline = true
+--vim.cmd.colorscheme "catppuccin"
+
 
 vim.cmd('set mouse=a')
 vim.opt.relativenumber = true
@@ -49,11 +51,14 @@ vim.api.nvim_create_autocmd('TextYankPost', {
 --vim.wo.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
 
 -- fold method settings ---------
--- vim.opt.foldmethod = 'indent'
+-- vim.opt.foldmethod = 'expr'
+-- vim.opt.foldexpr = 'v:lua.vim.treesitter.foldexpr()'
 vim.opt.foldmethod='expr'
 vim.opt.foldexpr='nvim_treesitter#foldexpr()'
 vim.opt.foldlevel = 99
 vim.opt.splitright = true
+
+vim.o.autocomplete = true
 
 --require("config.lazy")
 --require("config.keymap")

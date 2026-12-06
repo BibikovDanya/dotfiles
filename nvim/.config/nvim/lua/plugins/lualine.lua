@@ -4,8 +4,8 @@ return {
   config = function()
     require('lualine').setup({
       options = {
-        --theme = 'catppuccin'
-        theme = 'gruvbox-material'
+        theme = 'catppuccin'
+        --theme = 'gruvbox-material'
       }
     })
   end

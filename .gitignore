@@ -2,3 +2,6 @@
 
 **/.DS_Store
 /ideaSettings.zip
+
+!tmux/.config/tmux/plugins/tpm
+tmux/.config/tmux/plugins/tpm/**

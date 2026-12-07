@@ -4,6 +4,8 @@
 #theme = ENCOM
 theme = iTerm2 Default 
 
+title = "👻 ghostty"
+
 font-family = FiraCode Nerd Font
 font-size = 14
 

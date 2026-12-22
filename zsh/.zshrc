@@ -1,10 +1,13 @@
 
+bindkey -e
 ## cashe autocomplite
 autoload -Uz compinit
 compinit -C -u
 
+
 #postgresql
 export PATH="/usr/local/opt/postgresql@16/bin:$PATH"
+
 
 ## editor
 export KUBE_EDITOR="nvim"
@@ -14,8 +17,10 @@ export EDITOR="nvim"
 export PATH="~/.local/bin:$PATH"
 
 ## kube
+source <(kubectl completion zsh)
+compdef __start_kubectl k
 #export KUBECONFIG=/home/dbibikov/.kube/configs_d/rtng-test.yaml.conf:/home/dbibikov/.kube/configs_d/common-test01.yaml.conf:
-export KUBECONFIG=$HOME/.kube/configs_d/rtng-test.yaml.conf:$HOME/.kube/configs_d/common-test01.yaml.conf:
+#export KUBECONFIG=$HOME/.kube/configs_d/rtng-test.yaml.conf:$HOME/.kube/configs_d/common-test01.yaml.conf:
 
 ## k9s
 export K9S_CONFIG_DIR=$HOME/.config/k9s
@@ -25,8 +30,8 @@ export DOCKER_CONTEXT=colima
 
 ##scripts
 #getlogs script
-source $HOME/project/scripts/get_logs
-source $HOME/project/scripts/get_versions
+#source $HOME/project/scripts/get_logs
+#source $HOME/project/scripts/get_versions
 
 
 ################################ aliases
@@ -45,6 +50,9 @@ alias viprv='nvim $(prv)'
 
 #source /usr/local/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 alias py3='python3'
+
+### k8s 
+alias k=kubectl
 
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
@@ -87,4 +95,9 @@ npx() {
 }
 
 
+
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:/Users/danya/.lmstudio/bin"
+# End of LM Studio CLI section
 
